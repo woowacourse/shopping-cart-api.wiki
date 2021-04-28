@@ -1,0 +1,142 @@
+## 상품
+
+### **목록 조회**
+
+`GET /api/products` 
+
+```json
+# 응답
+[
+		{
+				id: 
+				price: 
+				name: 
+				image_url: 
+		},
+		...
+]
+```
+
+### **추가**
+
+`POST /api/products`
+
+```json
+# 요청
+{
+		price: 
+		name: 
+		image_url: 
+}
+```
+
+```json
+# 응답
+201
+header
+content_location: /api/products/{product_id}
+```
+
+### **단일 조회**
+
+`GET /api/products/{product_id}`
+
+```json
+# 응답
+{
+		id:
+		price: 
+		name: 
+		image_url: 
+}
+```
+
+### 단일 **삭제**
+
+`DELETE /api/products/{product_id}`
+
+204
+
+## 장바구니
+
+### 목록 조회
+
+`GET /api/customers/{customer_name}/carts`
+
+```json
+# 응답
+[
+		{
+				cart_id: 
+				price: 
+				name: 
+				image_url: 
+		},
+		...
+]
+```
+
+### 장바구니에 상품 추가
+
+`POST /api/customers/{customer_name}/carts`
+
+```json
+# 요청
+{
+		product_id: 
+}
+```
+
+```json
+# 응답
+201
+header
+content_location: /api/customers/{customer_name}/carts/{cart_id}
+```
+
+### 단일 삭제
+
+`DELETE /api/customers/{customer_name}/carts/{cart_id}`
+
+204
+
+## 주문
+
+### 주문 추가(주문하기)
+
+`POST /api/customers/{customer_name}/orders`
+
+```json
+# 요청
+[
+		{
+				cart_id:
+				quantity:
+		},
+		...
+]
+```
+
+```json
+# 응답
+201
+header
+content_location: /api/customers/{customer_name}/carts/{cart_id}
+```
+
+### 주문 내역 조회
+
+`GET /api/customers/{customer_name}/orders`
+
+```json
+# 응답
+[
+		{
+				price: 
+				name: 
+				image_url: 
+				quantity: 
+		},
+		...
+
+```
