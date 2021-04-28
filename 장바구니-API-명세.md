@@ -6,6 +6,7 @@
 
 ```json
 # 응답
+200
 [
     {
         "id": 1,
@@ -43,6 +44,7 @@ content_location: /api/products/{product_id}
 
 ```json
 # 응답
+200
 {
     "id": 1,
     "price": 10000,
@@ -55,7 +57,10 @@ content_location: /api/products/{product_id}
 
 `DELETE /api/products/{product_id}`
 
+```json
+# 응답
 204
+```
 
 ## 장바구니
 
@@ -65,6 +70,7 @@ content_location: /api/products/{product_id}
 
 ```json
 # 응답
+200
 [
     {
         "cart_id": 1,
@@ -98,7 +104,9 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 
 `DELETE /api/customers/{customer_name}/carts/{cart_id}`
 
+```json
 204
+```
 
 ## 주문
 
@@ -130,6 +138,7 @@ content_location: /api/customers/{customer_name}/orders/{order_id}
 
 ```json
 # 응답
+200
 [
     {
         "order_id": 1,
