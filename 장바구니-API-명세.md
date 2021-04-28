@@ -7,13 +7,13 @@
 ```json
 # 응답
 [
-		{
-				id: 
-				price: 
-				name: 
-				image_url: 
-		},
-		...
+    {
+        id: 
+        price: 
+        name: 
+        image_url: 
+    },
+    ...
 ]
 ```
 
@@ -24,9 +24,9 @@
 ```json
 # 요청
 {
-		price: 
-		name: 
-		image_url: 
+    price: 
+    name: 
+    image_url: 
 }
 ```
 
@@ -44,10 +44,10 @@ content_location: /api/products/{product_id}
 ```json
 # 응답
 {
-		id:
-		price: 
-		name: 
-		image_url: 
+    id:
+    price: 
+    name: 
+    image_url: 
 }
 ```
 
@@ -66,13 +66,13 @@ content_location: /api/products/{product_id}
 ```json
 # 응답
 [
-		{
-				cart_id: 
-				price: 
-				name: 
-				image_url: 
-		},
-		...
+    {
+        cart_id: 
+        price: 
+        name: 
+        image_url: 
+    },
+    ...
 ]
 ```
 
@@ -83,7 +83,7 @@ content_location: /api/products/{product_id}
 ```json
 # 요청
 {
-		product_id: 
+    product_id: 
 }
 ```
 
@@ -109,11 +109,11 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 ```json
 # 요청
 [
-		{
-				cart_id:
-				quantity:
-		},
-		...
+    {
+        cart_id:
+        quantity:
+    },
+    ...
 ]
 ```
 
@@ -131,12 +131,12 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 ```json
 # 응답
 [
-		{
-				price: 
-				name: 
-				image_url: 
-				quantity: 
-		},
-		...
-
+    {
+        price: 
+        name: 
+        image_url: 
+        quantity: 
+    },
+    ...
+]
 ```
