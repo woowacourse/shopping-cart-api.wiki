@@ -44,10 +44,10 @@ content_location: /api/products/{product_id}
 ```json
 # 응답
 {
-    id:
-    price: 10000,
-    name: "치킨",
-    image_url: "http://example.com/chicken.jpg"
+    "id": 1,
+    "price": 10000,
+    "name": "치킨",
+    "image_url": "http://example.com/chicken.jpg"
 }
 ```
 
@@ -67,10 +67,10 @@ content_location: /api/products/{product_id}
 # 응답
 [
     {
-        cart_id: 1
-        price: 10000,
-        name: "치킨"
-        image_url: "http://example.com/chicken.jpg"
+        "cart_id": 1,
+        "price": 10000,
+        "name": "치킨",
+        "image_url": "http://example.com/chicken.jpg"
     },
     ...
 ]
@@ -83,7 +83,7 @@ content_location: /api/products/{product_id}
 ```json
 # 요청
 {
-    product_id: 1
+    "product_id": 1
 }
 ```
 
@@ -110,8 +110,8 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 # 요청
 [
     {
-        cart_id: 1,
-        quantity: 5
+        "cart_id": 1,
+        "quantity": 5
     },
     ...
 ]
@@ -132,10 +132,10 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 # 응답
 [
     {
-        price: 10000,
-        name: 
-        image_url: 
-        quantity: 
+        "price": 10000,
+        "name": "치킨",
+        "image_url": "http://example.com/chicken.jpg",
+        "quantity": 5
     },
     ...
 ]
