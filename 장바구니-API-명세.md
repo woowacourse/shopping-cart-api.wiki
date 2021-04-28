@@ -121,7 +121,7 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 # 응답
 201
 header
-content_location: /api/customers/{customer_name}/carts/{cart_id}
+content_location: /api/customers/{customer_name}/orders/{order_id}
 ```
 
 ### 주문 내역 조회
@@ -131,12 +131,19 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 ```json
 # 응답
 [
-    {
+  {
+    "order_id": 1,
+    "order_details": [
+      {
+        "product_id": 1,
         "price": 10000,
         "name": "치킨",
         "image_url": "http://example.com/chicken.jpg",
         "quantity": 5
-    },
-    ...
+      },
+      ...
+    ]
+  },
+  ...
 ]
 ```
