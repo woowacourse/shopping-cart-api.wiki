@@ -8,10 +8,10 @@
 # 응답
 [
     {
-        id: 1,
-        price: 10000,
-        name: "치킨",
-        image_url: "http://example.com/chicken.jpg"
+        "id": 1,
+        "price": 10000,
+        "name": "치킨",
+        "image_url": "http://example.com/chicken.jpg"
     },
     ...
 ]
