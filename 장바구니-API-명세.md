@@ -1,6 +1,6 @@
-## 상품
+# 상품
 
-### **목록 조회**
+### 상품 목록 조회
 
 `GET /api/products` 
 
@@ -18,7 +18,7 @@
 ]
 ```
 
-### **추가**
+### 상품 추가
 
 `POST /api/products`
 
@@ -38,7 +38,7 @@ header
 content_location: /api/products/{product_id}
 ```
 
-### **단일 조회**
+### 상품 단일 조회
 
 `GET /api/products/{product_id}`
 
@@ -53,7 +53,7 @@ content_location: /api/products/{product_id}
 }
 ```
 
-### 단일 **삭제**
+### 상품 단일 삭제
 
 `DELETE /api/products/{product_id}`
 
@@ -62,9 +62,9 @@ content_location: /api/products/{product_id}
 204
 ```
 
-## 장바구니
+# 장바구니
 
-### 목록 조회
+### 장바구니 아이템 목록 조회
 
 `GET /api/customers/{customer_name}/carts`
 
@@ -82,7 +82,7 @@ content_location: /api/products/{product_id}
 ]
 ```
 
-### 장바구니에 상품 추가
+### 장바구니 아이템 추가
 
 `POST /api/customers/{customer_name}/carts`
 
@@ -100,7 +100,7 @@ header
 content_location: /api/customers/{customer_name}/carts/{cart_id}
 ```
 
-### 단일 삭제
+### 장바구니 아이템 단일 삭제
 
 `DELETE /api/customers/{customer_name}/carts/{cart_id}`
 
@@ -132,7 +132,7 @@ header
 content_location: /api/customers/{customer_name}/orders/{order_id}
 ```
 
-### 주문 내역 조회
+### 주문 목록(내역) 조회
 
 `GET /api/customers/{customer_name}/orders`
 
