@@ -108,7 +108,7 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 204
 ```
 
-## 주문
+# 주문
 
 ### 주문 추가(주문하기)
 
@@ -155,4 +155,26 @@ content_location: /api/customers/{customer_name}/orders/{order_id}
     },
     ...
 ]
+```
+
+### 주문 단일 조회
+
+`GET /api/customers/{customer_name}/orders/{order_id}`
+
+```json
+# 응답
+200
+{
+    "order_id": 1,
+    "order_details": [
+        {
+            "product_id": 1,
+            "price": 10000,
+            "name": "치킨",
+            "image_url": "http://example.com/chicken.jpg",
+            "quantity": 5
+        },
+        ...
+    ]
+}
 ```
