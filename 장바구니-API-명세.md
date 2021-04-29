@@ -105,6 +105,7 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 `DELETE /api/customers/{customer_name}/carts/{cart_id}`
 
 ```json
+# 응답
 204
 ```
 
