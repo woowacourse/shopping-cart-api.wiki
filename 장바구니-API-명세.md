@@ -35,7 +35,7 @@
 # 응답
 201
 header
-content_location: /api/products/{product_id}
+Location: /api/products/{product_id}
 ```
 
 ### 상품 단일 조회
@@ -97,7 +97,7 @@ content_location: /api/products/{product_id}
 # 응답
 201
 header
-content_location: /api/customers/{customer_name}/carts/{cart_id}
+Location: /api/customers/{customer_name}/carts/{cart_id}
 ```
 
 ### 장바구니 아이템 단일 삭제
@@ -130,7 +130,7 @@ content_location: /api/customers/{customer_name}/carts/{cart_id}
 # 응답
 201
 header
-content_location: /api/customers/{customer_name}/orders/{order_id}
+Location: /api/customers/{customer_name}/orders/{order_id}
 ```
 
 ### 주문 목록(내역) 조회
